@@ -2,7 +2,7 @@ from pathlib import Path
 import numpy as np
 from scalar import StandardScaler
 from knn import KNN
-from metrices import confusion_matrix
+from metrics import confusion_matrix
 
 DATASET_PATH = (
     Path(__file__).resolve().parent.parent

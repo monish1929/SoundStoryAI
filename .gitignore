@@ -24,3 +24,17 @@ tone.wav
 # Experiment logs
 mlruns/
 logs/
+
+.venv/
+__pycache__/
+*.pyc
+
+data/raw/
+data/processed/
+checkpoints/
+
+*.npz
+*.pth
+*.joblib
+
+.env
